@@ -10,6 +10,7 @@
 <img src="https://img.shields.io/github/followers/shoaibkhan188626?label=Followers&style=flat&color=2C5364" alt="GitHub followers" />
 <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-2EC4B6?style=flat" alt="Open to remote roles" />
 <img src="https://img.shields.io/badge/📍-Nanded%2C%20Maharashtra%2C%20India-203A43?style=flat" alt="Location" />
+<a href="https://shoaibkhan188626.github.io/shoaib-portfolio/"><img src="https://img.shields.io/badge/🌐-Portfolio-2EC4B6?style=flat" alt="Portfolio" /></a>
 
 </div>
 
@@ -170,6 +171,7 @@ I'm open to **remote Full Stack / MERN opportunities worldwide** — and always 
 
 <br/>
 
+<a href="https://shoaibkhan188626.github.io/shoaib-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-2EC4B6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
 <a href="https://www.linkedin.com/in/shoaib-ulla-khan-80302033a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="mailto:shoaibullakhan15@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 <a href="https://github.com/shoaibkhan188626?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
