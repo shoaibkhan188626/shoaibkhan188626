@@ -1,75 +1,183 @@
-# Hi, I'm Shoaib Ullah Khan
+<div align="center">
 
-### Full Stack MERN Developer · 4 years of experience · Nanded, Maharashtra, India
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=Shoaib%20Ullah%20Khan&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20MERN%20Developer%20%C2%B7%204%20Years%20%C2%B7%20Open%20to%20Remote&descAlignY=57&descSize=17" alt="Shoaib Ullah Khan — Full Stack MERN Developer" />
 
-I build scalable, high-performance web and mobile applications with **MongoDB, Express.js, React, and Node.js** — from RESTful APIs and database modeling to microservices architecture and frontend optimization. My work has spanned SaaS and healthcare platforms, with a focus on system reliability, performance, and user experience.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2EC4B6&center=true&vCenter=true&width=760&lines=Building+scalable+MERN+applications;React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+MongoDB;REST+APIs%2C+Microservices+%26+CI%2FCD;Healthcare%2C+E-commerce+%26+Mobile+Products" alt="Typing introduction" /></a>
 
-**Open to remote Full Stack / MERN developer roles.**
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=shoaibkhan188626&label=Profile%20views&color=2EC4B6&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/shoaibkhan188626?label=Followers&style=flat&color=2C5364" alt="GitHub followers" />
+<img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-2EC4B6?style=flat" alt="Open to remote roles" />
+<img src="https://img.shields.io/badge/📍-Nanded%2C%20Maharashtra%2C%20India-203A43?style=flat" alt="Location" />
+
+</div>
 
 ---
 
-## What I do
+## 👋 About Me
 
-- **Backend & APIs** — Secure RESTful APIs with Node.js and Express.js, JWT/OAuth authentication, and microservices that scale independently (99.9% uptime maintained during peak loads)
-- **Frontend & mobile** — Responsive React interfaces and React Native apps, with Redux state management and performance-focused UI work
-- **Performance** — MongoDB optimization and caching strategies that cut API response times by up to 50%; systems handling 10,000+ daily requests and user bases growing from 10,000 to 20,000
-- **Quality & delivery** — Jest test suites (95% coverage, 30% fewer production bugs) and CI/CD pipelines with Docker and Jenkins that shortened release cycles by 40%
+I don't just ship features — I engineer complete products, end to end. From database schema to deployment pipeline, I build **fast, reliable, production-grade web and mobile applications** with the MERN stack, and I obsess over the details most people skip: API design, query performance, test coverage, and clean architecture that stays maintainable as a product grows.
 
-## Tech stack
+Over the past **4 years** I've built systems across **healthcare, e-commerce, mobility, and live streaming** — including platforms that scaled from **10,000 to 20,000 users**, APIs handling **10,000+ requests a day**, and microservices holding **99.9% uptime** under peak load.
 
-**Frontend**
+```javascript
+const shoaib = {
+  role: "Full Stack MERN Developer",
+  experience: "4 years",
+  stack: ["React", "React Native", "Node.js", "Express.js", "MongoDB"],
+  strengths: ["REST API design", "Microservices", "Performance optimization", "CI/CD"],
+  domains: ["Healthcare", "E-commerce", "Mobility & Tracking", "Live Streaming"],
+  currentlyBuilding: ["WallSync", "Healthcare appointment ecosystem", "Microservices e-commerce backend"],
+  openTo: "Remote Full Stack / MERN roles worldwide 🌍",
+};
+```
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-0081CB?style=flat&logo=material-ui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+<div align="center">
 
-**Backend & databases**
+| 🚀 4+ Years | ⚡ 50% Faster APIs | 🛡️ 99.9% Uptime | ✅ 95% Test Coverage | 👥 20K Users Supported |
+| :---: | :---: | :---: | :---: | :---: |
+| building production software | through caching & query tuning | microservices at peak load | Jest suites, 30% fewer prod bugs | platforms that scaled 2× |
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+</div>
 
-**DevOps & tools**
+---
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+## 🧰 Tech Arsenal
 
-**Architecture & practices:** Microservices · RESTful APIs · Authentication (JWT, OAuth) · Responsive Design · Agile/Scrum
+<div align="center">
 
-## Experience
+<img src="https://skillicons.dev/icons?i=js,react,redux,tailwind,materialui,bootstrap,html,css&perline=8" alt="Frontend skills" />
 
-| Role | Company | Period |
-| --- | --- | --- |
-| Full Stack Developer | Falkondata, Salt Lake City, USA (Remote) | Apr 2025 – May 2025 |
-| Full Stack (MERN) Developer | Intware Technology, Hyderabad, India | Nov 2022 – Feb 2025 |
-| Front End Developer | Tekisky Pvt. Ltd. | Sep 2021 – Nov 2022 |
+<br/>
 
-*Bachelor of Computer Applications (BCA), Sabarmati University, 2016 – 2019*
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,docker,jenkins,git,github&perline=8" alt="Backend and DevOps skills" />
 
-## Projects I've shipped
+<br/><br/>
 
-- **SimpleChime — Healthcare CRM & Appointment Management** — Full-stack MERN features for two-way messaging, online scheduling, and no-show optimization, with EHR connectivity and React dashboards for worklists, cancellations, and waitlists.
-- **Shahen — User & Driver Apps (React Native)** — APIs and mobile UI for registration, geo-fencing, live tracking, payments, and order management, with order matching optimized by 25% through MongoDB indexing.
-- **Ever Shop — E-commerce Platform** — Database schemas for large-scale product and order management, JWT authentication with role-based access control, cart/checkout/payment APIs, and Redux-powered responsive UI.
-- **Hit Radio — Live Streaming Platform** — Backend services for live streaming, CMS, and authentication, with real-time notifications and Docker/Jenkins CI/CD.
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/REST_APIs-2EC4B6?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Microservices-2C5364?style=for-the-badge" alt="Microservices" />
+<img src="https://img.shields.io/badge/JWT_%2F_OAuth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT and OAuth" />
+<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
+<img src="https://img.shields.io/badge/Agile_%2F_Scrum-0052CC?style=for-the-badge" alt="Agile and Scrum" />
 
-## Selected public work
+</div>
 
-- [**WallSync**](https://github.com/shoaibkhan188626/WallSync) — React Native wallpaper app, with its [backend](https://github.com/shoaibkhan188626/wallsync_backend) as a separate service.
-- [**ecome_microservice_BE**](https://github.com/shoaibkhan188626/ecome_microservice_BE) — Microservices-based e-commerce backend.
+---
 
-## Connect with me
+## 💼 Experience
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shoaib-ulla-khan-80302033a)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shoaibullakhan15@gmail.com)
+| | Role | Company | Period |
+| :---: | --- | --- | --- |
+| 🌐 | **Full Stack Developer** | Falkondata — Salt Lake City, USA *(Remote)* | Apr 2025 – May 2025 |
+| 🏢 | **Full Stack (MERN) Developer** | Intware Technology — Hyderabad, India | Nov 2022 – Feb 2025 |
+| 🎨 | **Front End Developer** | Tekisky Pvt. Ltd. | Sep 2021 – Nov 2022 |
 
-📍 Nanded, Maharashtra, India · 🌐 Open to remote opportunities worldwide
+🎓 *Bachelor of Computer Applications (BCA) — Sabarmati University, 2016 – 2019*
+
+---
+
+## 🏆 Products I've Shipped
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 SimpleChime
+**Healthcare CRM & Appointment Management**
+
+Full-stack MERN platform for two-way patient messaging, online scheduling, and no-show optimization — with EHR connectivity that eliminated duplicate data entry, plus React dashboards for worklists, cancellations, and waitlists.
+
+`React` `Node.js` `Express` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 Shahen — User & Captain Apps
+**React Native Mobility Platform**
+
+End-to-end APIs and mobile UI for registration, geo-fencing, live tracking, and payments — with order matching optimized **25%** through smart MongoDB indexing.
+
+`React Native` `Node.js` `MongoDB` `Geo-fencing`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 Ever Shop
+**E-commerce Platform**
+
+Database schemas built for large-scale product and order management, JWT authentication with role-based access control, and cart, checkout, payment, and order-tracking APIs behind a Redux-powered responsive UI.
+
+`React` `Redux` `JWT` `RBAC`
+
+</td>
+<td width="50%" valign="top">
+
+### 📻 Hit Radio
+**Live Streaming Platform**
+
+Backend services for live streaming, CMS, and authentication, with real-time notifications — deployed through automated Docker and Jenkins CI/CD pipelines with monitoring and load balancing.
+
+`Node.js` `Docker` `Jenkins` `CI/CD`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔭 Selected Public Work
+
+<div align="center">
+
+<a href="https://github.com/shoaibkhan188626/WallSync"><img width="49%" src="https://opengraph.githubassets.com/1/shoaibkhan188626/WallSync" alt="WallSync — React Native wallpaper app" /></a>
+<a href="https://github.com/shoaibkhan188626/ecome_microservice_BE"><img width="49%" src="https://opengraph.githubassets.com/1/shoaibkhan188626/ecome_microservice_BE" alt="E-commerce microservices backend" /></a>
+
+**[WallSync](https://github.com/shoaibkhan188626/WallSync)** — a polished React Native wallpaper app with its own [backend service](https://github.com/shoaibkhan188626/wallsync_backend) &nbsp;·&nbsp; **[ecome_microservice_BE](https://github.com/shoaibkhan188626/ecome_microservice_BE)** — microservices-based e-commerce backend
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shoaibkhan188626&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=86400" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shoaibkhan188626&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&cache_seconds=86400" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=shoaibkhan188626&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shoaibkhan188626&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution activity graph" />
+
+</div>
+
+---
+
+## 🤝 Let's Build Something Great
+
+<div align="center">
+
+I'm open to **remote Full Stack / MERN opportunities worldwide** — and always up for talking architecture, performance, or ambitious product ideas.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/shoaib-ulla-khan-80302033a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:shoaibullakhan15@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
+<a href="https://github.com/shoaibkhan188626?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+
+<br/><br/>
+
+*"Clean architecture. Fast APIs. Products that scale."*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="Footer wave" />
+
+</div>
